@@ -1,16 +1,35 @@
-# React + Vite
+# Interactive 3D Glass Shatter Simulation
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A real-time 3D web experience featuring a rotating glass cube, a metal ball impact, and physically simulated glass fragments.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View the live demo](https://glass-cube-shatter.vercel.app/)
 
-## React Compiler
+## Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![Interactive glass shatter simulation](YOUR_SCREENSHOT_URL)
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Rotating transparent glass cube
+- Metal ball impact and shatter interaction
+- Dynamic glass fragments with rigid-body physics
+- Studio-style lighting, reflections, and shadows
+- Interactive 3D rendering in the browser
+
+## Built With
+
+- React
+- Three.js
+- React Three Fiber
+- React Three Drei
+- React Three Rapier
+- Vite
+
+## Getting Started
+
+### Requirements
+
+- Node.js
+- npm
